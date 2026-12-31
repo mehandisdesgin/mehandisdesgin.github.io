@@ -1,0 +1,23 @@
+:root{--teal:#0b3b3c;--teal2:#0f5a5b;--coral:#e4572e;--mint:#e8f4f1;--paper:#fdfefd;--ink:#17302f;--soft:#4c6a67;--line:#cfe3de}
+*{box-sizing:border-box}body{margin:0;font-family:Verdana,Geneva,'Segoe UI',sans-serif;color:var(--ink);background:var(--mint);line-height:1.65;font-size:16px}
+header{background:linear-gradient(120deg,var(--teal),var(--teal2));color:#fff;padding:18px 20px;border-bottom:6px solid var(--coral)}
+header .brand{font-size:26px;font-weight:700;letter-spacing:.5px}header .brand a{color:#fff;text-decoration:none}
+header nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}header nav a{color:#dff3ef;text-decoration:none;border:1px solid #ffffff55;border-radius:999px;padding:3px 12px;font-size:13px}
+header nav a:hover{background:var(--coral);border-color:var(--coral);color:#fff}
+main{max-width:920px;margin:0 auto;padding:28px 20px 10px}
+article{background:var(--paper);border:1px solid var(--line);border-left:8px solid var(--teal2);border-radius:14px;padding:30px 34px;box-shadow:0 6px 24px rgba(11,59,60,.10)}
+h1{font-size:32px;line-height:1.25;color:var(--teal);margin:0 0 14px}h2{font-size:22px;color:var(--teal2);margin:30px 0 10px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+h3{font-size:17px;color:var(--coral);margin:20px 0 6px}p{margin:0 0 14px}ul{margin:0 0 16px;padding-left:22px}li{margin-bottom:9px}
+a{color:var(--teal2)}a:hover{color:var(--coral)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:20px 0}
+.gallery figure{margin:0;background:var(--mint);border:1px solid var(--line);border-radius:12px;padding:8px}
+.gallery img{width:100%;height:auto;display:block;border-radius:8px}
+.gallery figcaption{font-size:13px;color:var(--soft);padding:7px 2px 2px}
+.cta{background:var(--teal);color:#eaf6f3;border-radius:12px;padding:18px 22px;margin:26px 0}
+.cta a{color:#ffb59d;font-weight:700}
+.related{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 4px}.related a{background:var(--mint);border:1px solid var(--line);border-radius:999px;padding:5px 14px;text-decoration:none;font-size:14px}
+.catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:16px 0}
+.catgrid a{background:var(--mint);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none}
+footer{background:var(--teal);color:#cfe6e1;margin-top:36px;padding:26px 20px;font-size:14px}
+footer .wrap{max-width:920px;margin:0 auto}footer a{color:#ffb59d}
+@media(max-width:640px){article{padding:22px 18px}h1{font-size:26px}}
