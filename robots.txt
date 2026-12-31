@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://mahandis.com/sitemap.xml
+Sitemap: https://mehandisdesgin.github.io/sitemap.xml
